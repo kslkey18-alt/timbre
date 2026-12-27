@@ -1,0 +1,39 @@
+# Android 构建、IDE 状态
+/build/
+/out/
+/.gradle/
+/.idea/
+*.iml
+local.properties
+*.apk
+*.aab
+*.apks
+*.idsig
+*.class
+*.dex
+*.jar
+*.log
+__pycache__/
+*.py[cod]
+# 签名和本地配置
+.env
+.env.*
+.signing/
+aurora-tools/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.pass
+# 本地测试音视频、测量输出与缓存
+*.wav
+*.flac
+*.mp3
+*.mp4
+*.mov
+*.f32
+*.pcm
+*.raw
+*.zip
+.DS_Store
